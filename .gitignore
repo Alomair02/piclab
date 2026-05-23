@@ -1,0 +1,8 @@
+.venv/
+gfpgan/
+meshhen/
+meshhen_out/
+output/
+pics/
+weights/
+*.pth
